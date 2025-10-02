@@ -1,0 +1,8 @@
+# Visual Studio / WinForms
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.pdb
+*.cache
